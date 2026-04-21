@@ -365,6 +365,20 @@ img { max-width: 100%; display: block; }
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+.footer__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.footer__legal {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
+}
+.footer__legal:hover { color: var(--accent-1); }
 .footer__copy {
   font-size: 0.8rem;
   color: var(--text-secondary);
@@ -406,6 +420,7 @@ img { max-width: 100%; display: block; }
   .cards { grid-template-columns: 1fr; }
   .about__grid { grid-template-columns: 1fr; }
   .footer__inner { flex-direction: column; text-align: center; }
+  .footer__right { align-items: center; }
 }
 
 @media (max-width: 480px) {
